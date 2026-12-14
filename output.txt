@@ -1,0 +1,41 @@
+field B = 10 mT, moment m = 1.96e-13 A m^2,  mB = 1.96e-15 N m
+delta=0.01: slip ratio U/(a*Omega) = 0.106
+
+[water, mu = 1.0 mPa s]  D = 0.026 um^2/s
+  step-out, no flow:   362.5 Hz
+  speed at  10 Hz, no flow:   16.6 um/s
+  speed at  50 Hz, no flow:   83.1 um/s
+   0.5 dyn/cm^2: upstream above   37.8 Hz, step-out  360.3 Hz  -> climbable
+   1.0 dyn/cm^2: upstream above   75.6 Hz, step-out  358.1 Hz  -> climbable
+   2.5 dyn/cm^2: upstream above  189.1 Hz, step-out  351.5 Hz  -> climbable
+   5.0 dyn/cm^2: upstream above  378.2 Hz, step-out  340.5 Hz  -> NOT climbable
+  highest climbable wall shear stress: 4.5 dyn/cm^2
+
+[blood-like, mu = 3.5 mPa s]  D = 0.007 um^2/s
+  step-out, no flow:   103.6 Hz
+  speed at  10 Hz, no flow:   16.6 um/s
+  speed at  50 Hz, no flow:   83.1 um/s
+   0.5 dyn/cm^2: upstream above   10.8 Hz, step-out  102.9 Hz  -> climbable
+   1.0 dyn/cm^2: upstream above   21.6 Hz, step-out  102.3 Hz  -> climbable
+   2.5 dyn/cm^2: upstream above   54.0 Hz, step-out  100.4 Hz  -> climbable
+   5.0 dyn/cm^2: upstream above  108.0 Hz, step-out   97.3 Hz  -> NOT climbable
+  highest climbable wall shear stress: 4.5 dyn/cm^2
+
+Gap sensitivity (blood-like, 2.5 dyn/cm^2):
+  delta=0.003: slip 0.129, upstream above   37.1 Hz, step-out   82.9 Hz
+  delta=0.010: slip 0.106, upstream above   54.0 Hz, step-out  100.4 Hz
+  delta=0.030: slip 0.076, upstream above   92.6 Hz, step-out  124.6 Hz
+  delta=0.100: slip 0.025, upstream above  390.8 Hz, step-out  170.2 Hz
+
+Field-strength sweep (blood-like fluid):
+  B =     5 mT: step-out    51.8 Hz, highest climbable shear   2.3 dyn/cm^2
+  B =    10 mT: step-out   103.6 Hz, highest climbable shear   4.5 dyn/cm^2
+  B =    20 mT: step-out   207.2 Hz, highest climbable shear   9.1 dyn/cm^2
+  B =    50 mT: step-out   517.9 Hz, highest climbable shear  22.6 dyn/cm^2
+  B =   100 mT: step-out  1035.8 Hz, highest climbable shear  45.3 dyn/cm^2
+
+Closed-loop Y-path trials (blood-like fluid, 30 trials each):
+   0.5 dyn/cm^2 at   43.2 Hz: 30/30 reached the branch, 0 halted, 0 hit wall, RMS cross-track 0.05 body lengths
+   1.0 dyn/cm^2 at   81.9 Hz: 30/30 reached the branch, 0 halted, 0 hit wall, RMS cross-track 0.05 body lengths
+   2.5 dyn/cm^2 at   80.3 Hz: 30/30 reached the branch, 0 halted, 0 hit wall, RMS cross-track 0.03 body lengths
+   5.0 dyn/cm^2 at   77.8 Hz: 0/30 reached the branch, 0 halted, 0 hit wall, RMS cross-track 0.03 body lengths
